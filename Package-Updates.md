@@ -1,5 +1,3 @@
-# Package Updates
-
 This wiki page is dedicated to keeping track of issues related with package updates.
 
 #### styled-components
